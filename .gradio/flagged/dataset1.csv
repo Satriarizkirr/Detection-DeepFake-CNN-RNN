@@ -1,0 +1,2 @@
+Upload Video,Hasil Deteksi,timestamp
+"{""video"": "".gradio\\flagged\\Upload Video\\38261d6bc2f48760f299\\download 2.mp4"", ""subtitles"": null}","{""label"": ""DEEPFAKE"", ""confidences"": [{""label"": ""DEEPFAKE"", ""confidence"": 0.7569727897644043}, {""label"": ""REAL"", ""confidence"": 0.2430272102355957}]}",2025-08-08 01:53:25.963543
